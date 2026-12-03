@@ -34,8 +34,8 @@
                 </div>
             <!--First Killer Selection Column-->
                 <div class="dropdownKill" id="dropKills1">
-                    <input type="checkbox" id="judgment" name="judgment" value="The Judgment" onchange="namedCharPooled(name)">
-                    <label for="judgment">The Judgment <mark>NEW!</mark></label><br>
+                    <input type="checkbox" id="terrifier" name="terrifier" value="The Terrifier" onchange="namedCharPooled(name)">
+                    <label for="terrifier">The Terrifier <mark>NEW!</mark></label><br>
 
                     <input type="checkbox" id="trapper" name="trapper" value="The Trapper" onchange="namedCharPooled(name)">
                     <label for="trapper">The Trapper</label><br>
@@ -177,6 +177,9 @@
 
                     <input type="checkbox" id="slasher" name="slasher" value="The Slasher" onchange="namedCharPooled(name)">
                     <label for="slasher">The Slasher</label><br>
+
+                    <input type="checkbox" id="judgment" name="judgment" value="The Judgment" onchange="namedCharPooled(name)">
+                    <label for="judgment">The Judgment</label><br>
                 </div>  
             </div>
     <!--Perks Selection Start Here-->
@@ -210,16 +213,16 @@
                         <br>
                     </fieldset>
 
-                    <fieldset class="judgmentPerks">
-                        <legend>The Judgment <mark>NEW!</mark></legend>
-                        <input type="checkbox" id="celWit" name="celWit" value="Celestial Witness" onchange="namedPerkPooled(name)">
-                        <label for="celWit">Celestial Witness</label><br>
+                    <fieldset class="terrifierPerks">
+                        <legend>The Terrifier <mark>NEW!</mark></legend>
+                        <input type="checkbox" id="funBus" name="funBus" value="Funny Business" onchange="namedPerkPooled(name)">
+                        <label for="funBus">Funny Business</label><br>
 
-                        <input type="checkbox" id="hexUndYouThu" name="hexUndYouThu" value="Hex Under Your Thumb" onchange="namedPerkPooled(name)">
-                        <label for="hexUndYouThu">Hex: Under Your Thumb</label><br>    
+                        <input type="checkbox" id="kilSpr" name="kilSpr" value="Kill Spree" onchange="namedPerkPooled(name)">
+                        <label for="kilSpr">Kill Spree</label><br>    
 
-                        <input type="checkbox" id="layWas" name="layWas" value="Lay Waste" onchange="namedPerkPooled(name)">
-                        <label for="layWas">Lay Waste</label><br>
+                        <input type="checkbox" id="lau" name="lau" value="Laughingstock" onchange="namedPerkPooled(name)">
+                        <label for="lau">Laughingstock</label><br>
                     </fieldset>
 
                     <fieldset class="trapperPerks">
@@ -306,10 +309,6 @@
                         <label for="ovePre">Overwhelming Presence</label><br>
                     </fieldset>
 
-                </div>
-            <!--Second Perk Selection Column-->
-                <div class="dropdownPerk" id="dropPerks2">
-
                     <fieldset class="huntressPerks">
                         <legend>The Huntress</legend>
                         <input type="checkbox" id="beaPre" name="beaPre" value="Beast of Prey" onchange="namedPerkPooled(name)">
@@ -321,7 +320,11 @@
                         <input type="checkbox" id="terImp" name="terImp" value="Territorial Imperative" onchange="namedPerkPooled(name)">
                         <label for="terImp">Territorial Imperative</label><br>
                     </fieldset>
-                                
+
+                </div>
+            <!--Second Perk Selection Column-->
+                <div class="dropdownPerk" id="dropPerks2">
+      
                     <fieldset class="cannibalPerks">
                         <legend>The Cannibal</legend>
                         <input type="checkbox" id="bbq" name="bbq" value="Barbecue & Chilli" onchange="namedPerkPooled(name)">
@@ -418,10 +421,6 @@
                         <label for="thrTre">Thrilling Tremors</label><br>
                     </fieldset>
 
-                </div>
-            <!--Third Perk Selection Column-->
-                <div class="dropdownPerk" id="dropPerks3">
-                                
                     <fieldset class="demogorgonPerks">
                         <legend>The Demogorgon</legend>
                         <input type="checkbox" id="cruLim" name="cruLim" value="Cruel Limits" onchange="namedPerkPooled(name)">
@@ -446,6 +445,10 @@
                         <label for="zanTac">Zanshin Tactics</label><br>
                     </fieldset>
 
+                </div>
+            <!--Third Perk Selection Column-->
+                <div class="dropdownPerk" id="dropPerks3">
+                           
                     <fieldset class="deathslingerPerks">
                         <legend>The Deathslinger</legend>
                         <input type="checkbox" id="deaManSwi" name="deaManSwi" value="Dead Man's Switch" onchange="namedPerkPooled(name)">
@@ -528,11 +531,8 @@
 
                         <input type="checkbox" id="scoHooGifPai" name="scoHooGifPai" value="Scourge Hook: Gift of Pain" onchange="namedPerkPooled(name)">
                         <label title="Scourge Hook: Weeping Wounds" for="scoHooGifPai">Scourge Hook: Gift of Pain</label><br>
-                    </fieldset>  
-                </div>
-            <!--Fourth Perk Selection Column-->
-                <div class="dropdownPerk" id="dropPerks4">
-        
+                    </fieldset> 
+                    
                     <fieldset class="artistPerks">
                         <legend>The Artist</legend>
                         <input type="checkbox" id="griEmb" name="griEmb" value="Grim Embrace" onchange="namedPerkPooled(name)">
@@ -568,6 +568,9 @@
                         <input type="checkbox" id="sepTou" name="sepTou" value="Septic Touch" onchange="namedPerkPooled(name)">
                         <label for="sepTou">Septic Touch</label><br>
                     </fieldset>
+                </div>
+            <!--Fourth Perk Selection Column-->
+                <div class="dropdownPerk" id="dropPerks4">
                                 
                     <fieldset class="mastermindPerks">
                         <legend>The Mastermind</legend>
@@ -640,10 +643,7 @@
                         <input type="checkbox" id="hexTwoCanPla" name="hexTwoCanPla" value="Hex: Two Can Play" onchange="namedPerkPooled(name)">
                         <label for="hexTwoCanPla">Hex: Two Can Play</label><br>
                     </fieldset>
-                </div>
-            <!--Fifth Perk Selection Column-->
-                <div class="dropdownPerk" id="dropPerks5">
-           
+
                     <fieldset class="unknownPerks">
                         <legend>The Unknown</legend>
                         <input type="checkbox" id="unb" name="unb" value="Unbound" onchange="namedPerkPooled(name)">
@@ -691,7 +691,10 @@
                         <input type="checkbox" id="scoHooJagCom" name="scoHooJagCom" value="Scourge Hook: Jagged Compass" onchange="namedPerkPooled(name)">
                         <label for="scoHooJagCom">Scourge Hook: Jagged Compass</label><br>
                     </fieldset>
-
+                </div>
+            <!--Fifth Perk Selection Column-->
+                <div class="dropdownPerk" id="dropPerks5">
+           
                     <fieldset class="ghoulPerks">
                         <legend>The Ghoul</legend>
                         <input type="checkbox" id="forEnt" name="forEnt" value="Forever Entwined" onchange="namedPerkPooled(name)">
@@ -751,6 +754,20 @@
                         <input type="checkbox" id="silSha" name="silSha" value="Silent Shadow" onchange="namedPerkPooled(name)">
                         <label for="silSha">Silent Shadow</label><br>
                     </fieldset>
+
+                    <fieldset class="judgmentPerks">
+                        <legend>The Judgment</legend>
+                        <input type="checkbox" id="celWit" name="celWit" value="Celestial Witness" onchange="namedPerkPooled(name)">
+                        <label for="celWit">Celestial Witness</label><br>
+
+                        <input type="checkbox" id="hexUndYouThu" name="hexUndYouThu" value="Hex Under Your Thumb" onchange="namedPerkPooled(name)">
+                        <label for="hexUndYouThu">Hex: Under Your Thumb</label><br>    
+
+                        <input type="checkbox" id="layWas" name="layWas" value="Lay Waste" onchange="namedPerkPooled(name)">
+                        <label for="layWas">Lay Waste</label><br>
+                    </fieldset>
+
+
                 </div>
             </div>
     <!--Add-ons Selection Start Here-->

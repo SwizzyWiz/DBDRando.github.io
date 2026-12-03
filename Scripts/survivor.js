@@ -63,6 +63,7 @@ let elevRem = localStorage.getItem("elev");
 let kwonTaeRem = localStorage.getItem("kwonTae");
 let shanWiiRem = localStorage.getItem("shanWii");
 let auroStaRem = localStorage.getItem("auroSta");
+let sienShaRem = localStorage.getItem("sienSha");
 //Perks
 let univPerksRem = localStorage.getItem("univPerks");
 let anyChoRem = localStorage.getItem("anyCho");
@@ -283,6 +284,10 @@ let widOpeThrRem = localStorage.getItem("widOpeThr");
 let booSteRem = localStorage.getItem("booSte");
 let fruYouLabRem = localStorage.getItem("fruYouLab");
 let salCryRem = localStorage.getItem("salCry");
+//Sienna Shaw Perks
+let besGifEveRem = localStorage.getItem("besGifEve");
+let shaTraRem = localStorage.getItem("shaTra");
+let valRagRem = localStorage.getItem("valRag");
 
 //Fog Vials
 let fogVialRem = localStorage.getItem("fogVial");
@@ -437,6 +442,7 @@ function loadPref(){
     if(kwonTaeRem=="true"){checking("kwonTae",true);}
     if(shanWiiRem=="true"){checking("shanWii",true);}
     if(auroStaRem=="true"){checking("auroSta",true);}
+    if(sienShaRem=="true"){checking("sienSha",true);}
 
 //Perks
     if(univPerksRem=="true"){checking("univPerks",true);}
@@ -658,6 +664,10 @@ function loadPref(){
     if(booSteRem=="true"){checking("booSte",true);}
     if(fruYouLabRem=="true"){checking("fruYouLab",true);}
     if(salCryRem=="true"){checking("salCry",true);}
+//Sienna Shaw Perks
+    if(besGifEveRem=="true"){checking("besGifEve",true);}
+    if(shaTraRem=="true"){checking("shaTra",true);}
+    if(valRagRem=="true"){checking("valRag",true);}
 
 //Fog Vials
     if(fogVialRem=="true"){checking("fogVial",true);}
@@ -2481,6 +2491,7 @@ function selectAllSurv(){
     if(!$("#kwonTae").is(":checked")){checking("kwonTae",true);}
     if(!$("#shanWii").is(":checked")){checking("shanWii",true);}
     if(!$("#auroSta").is(":checked")){checking("auroSta",true);}
+    if(!$("#sienSha").is(":checked")){checking("sienSha",true);}
 }
 function deselectAllSurv(){
     if($("#dwigFai").is(":checked")){checking("dwigFai",false);}
@@ -2537,6 +2548,7 @@ function deselectAllSurv(){
     if($("#kwonTae").is(":checked")){checking("kwonTae",false);}
     if($("#shanWii").is(":checked")){checking("shanWii",false);}
     if($("#auroSta").is(":checked")){checking("auroSta",false);}
+    if($("#sienSha").is(":checked")){checking("sienSha",false);}
 }
 //Perks
 function selectAllPerk(){
@@ -2759,6 +2771,10 @@ function selectAllPerk(){
     if(!$("#booSte").is(":checked")){checking("booSte",true);}
     if(!$("#fruYouLab").is(":checked")){checking("fruYouLab",true);}
     if(!$("#salCry").is(":checked")){checking("salCry",true);}
+    //Sienna Shaw Perks
+    if(!$("#besGifEve").is(":checked")){checking("besGifEve",true);}
+    if(!$("#shaTra").is(":checked")){checking("shaTra",true);}
+    if(!$("#valRag").is(":checked")){checking("valRag",true);}
 }
 function deselectAllPerk(){
     if($("#univPerks").is(":checked")){checking("univPerks",false);}
@@ -2980,6 +2996,10 @@ function deselectAllPerk(){
     if($("#booSte").is(":checked")){checking("booSte",false);}
     if($("#fruYouLab").is(":checked")){checking("fruYouLab",false);}
     if($("#salCry").is(":checked")){checking("salCry",false);}
+    //Sienna Shaw Perks
+    if($("#besGifEve").is(":checked")){checking("besGifEve",false);}
+    if($("#shaTra").is(":checked")){checking("shaTra",false);}
+    if($("#valRag").is(":checked")){checking("valRag",false);}
 }
 //Items
 function selectAllItem(){
@@ -3164,7 +3184,8 @@ function fixedPerks(perk1,perk2,perk3,perk4){
                 document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Survivor/Characters/Universal/Dark Sense.png";
                 document.getElementById("perk" + (i + 1)).innerHTML = "Dark Sense";
                 document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "11pt";
-                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `Whenever a <b>Generator is completed</b>, <i>Dark Sense</i> activates when the Killer gets within <b>20 metres</b> of your location for <b style="color: #e8c252;">13</b>/
+                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `When the <b>Trial starts</b> and after a <b>Generator is completed</b>, you gain <b>1 Token</b>, up to <b>5 Tokens</b>.<br>
+                <i>Dark Sense</i> activates when the Killer gets within <b>20 metres</b> of your location, spend <b>1 Token</b> and for the next <b style="color: #e8c252;">13</b>/
                 <b style="color: #199b1e;">14</b>/
                 <b style="color: #ac3ee3;">15</b> seconds:
                 <ul><li>The <b>Aura of the Killer</b> is revealed to you</li>
@@ -3269,10 +3290,10 @@ function fixedPerks(perk1,perk2,perk3,perk4){
                 document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Survivor/Characters/Universal/Slippery Meat.png";
                 document.getElementById("perk" + (i + 1)).innerHTML = "Slippery Meat";
                 document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "18pt";
-                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `Other Survivors unhook you <b style="color: #e8c252;">90</b>/
-                <b style="color: #199b1e;">95</b>/
-                <b style="color: #ac3ee3;">100</b> % faster<br><br>
-                Whenever you are unhooked, you gain <b>5</b> % more <b>Haste</b> Status Effect`;
+                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `Other Survivors unhook you <b style="color: #e8c252;">65</b>/
+                <b style="color: #199b1e;">70</b>/
+                <b style="color: #ac3ee3;">75</b> % faster<br><br>
+                Whenever you are unhooked, you gain <b>7%</b> more <b>Haste</b> Status Effect`;
                 break;
             case "smaGam":
                 document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Survivor/Characters/Universal/Small Game.png";
@@ -3426,9 +3447,9 @@ function fixedPerks(perk1,perk2,perk3,perk4){
                 Suppresses the <b>urge to scream from any cause</b> at all times<br><br>
                 Suppresses all noises related to <b>unlocking Chests</b>, and <b>cleansing or blessing Totems</b><br><br>
                 Speeds up the Interaction speeds with <b>Chests</b> and <b>Totems</b> by 
-                <b style="color: #e8c252;">8</b>/
-                <b style="color: #199b1e;">9</b>/
-                <b style="color: #ac3ee3;">10</b> %`;
+                <b style="color: #e8c252;">23</b>/
+                <b style="color: #199b1e;">24</b>/
+                <b style="color: #ac3ee3;">25</b> %`;
                 break;
             case "iroWil":
                 document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Survivor/Characters/Jake Park/Iron Will.png";
@@ -5241,7 +5262,7 @@ function fixedPerks(perk1,perk2,perk3,perk4){
         
         //Kwon Tae-young Perks
             case "aPlaForUs":
-                document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Survivor/Characters/Kwon Tae-young/APlaceforUs.png";
+                document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Survivor/Characters/Kwon Tae-young/A Place For Us.png";
                 document.getElementById("perk" + (i + 1)).innerHTML = "A Place for Us";
                 document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "13pt";
                 document.getElementById("perkTooltip" + (i + 1)).innerHTML = `While <b>healing another Survivor</b>, both you and the healed Survivor gain the <b>Elusive</b> Status Effect<br><br>
@@ -5345,12 +5366,50 @@ function fixedPerks(perk1,perk2,perk3,perk4){
                 document.getElementById("perk" + (i + 1)).innerHTML = "Salvation's Cry";
                 document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "15pt";
                 document.getElementById("perkTooltip" + (i + 1)).innerHTML = `Whenever the <b>Killer is chasing you</b>:
-                <ul><li>You see the <b>Auras of other Survivors</b> for  
+                <ul><li>You see the <b>Auras of other Survivors</b> for 
                 <b style="color: #e8c252;">1</b>/
                 <b style="color: #199b1e;">2</b>/
                 <b style="color: #ac3ee3;">3</b> seconds.</li>
                 <li>Survivors <b>not being chased</b> see <b>your Aura for 5 seconds</b>.</li>
                 <li>Survivors <b>not being chased</b> see the <b>Killer's Aura for 5 seconds</b>.</li></ul>`;
+                break;
+        //Sienna Shaw Perks
+            case "besGifEve":
+                document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Survivor/Characters/Sienna Shaw/Best Gift Ever.png";
+                document.getElementById("perk" + (i + 1)).innerHTML = "Best Gift Ever";
+                document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "8pt";
+                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `<i>Best Gift Ever</i> starts the Trial with 
+                <b style="color: #e8c252;">4</b>/
+                <b style="color: #199b1e;">5</b>/
+                <b style="color: #ac3ee3;">6</b> <b>Tokens</b>:<br>
+                The <b>first time you drop an Item of each type</b>, spend <b>1 Token</b> to cause the <b>dropped item to be consumed by The Entity</b>, and benefit from an <b>effect based on the Item for the remainder of the Trial</b>:
+                <ul><li><b>Flashlights</b>: <b>Pallet-stunning the Killer</b> also causes them to be <b>blinded</b> for <b>2 seconds</b></li>
+                <li><b>Fog Vials</b>: <b>Fast-vaulting</b> causes your <b>Scratch Marks</b> to disappear <b>+50% faster</b> for <b>5 seconds</b></li>
+                <li><b>Keys</b>: You can <b>rummage each Chest +1 additional time</b></li>
+                <li><b>Maps</b>: You see <b>any Auras that last for a duration</b>, for <b>+1 second longer</b></li>
+                <li><b>Med-Kits</b>: <b>Healing a Survivor</b> causes <b>you to gain healing progress</b> at <b>25% speed</b></li>
+                <li><b>Toolboxes</b>: You see <b>Auras of the 3 Generators that are closest together</b></li></ul>`;
+                break;
+            case "shaTra":
+                document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Survivor/Characters/Sienna Shaw/Shared Trauma.png";
+                document.getElementById("perk" + (i + 1)).innerHTML = "Shared Trauma";
+                document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "15pt";
+                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `Taking a <b>protection hit</b> causes <b>you and all Survivors within 12 metres</b> to <b>recover from Exhausted while running</b> for 
+                <b style="color: #e8c252;">30</b>/
+                <b style="color: #199b1e;">35</b>/
+                <b style="color: #ac3ee3;">40</b> seconds.<br><br>
+                You also see <b>Auras of Survivors suffering from Exhausted</b> within <b>32 metres</b>.`;
+                break;
+            case "valRag":
+                document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Survivor/Characters/Sienna Shaw/Valkyrie's Rage.png";
+                document.getElementById("perk" + (i + 1)).innerHTML = "Valkyrie's Rage";
+                document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "15pt";
+                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `<i>Valkyrie's Rage</i> activates after <b>being chased</b> for 
+                <b style="color: #e8c252;">40</b>/
+                <b style="color: #199b1e;">35</b>/
+                <b style="color: #ac3ee3;">30</b> seconds:
+                <dl><li>The next time you <b>Pallet-stun the Killer</b>, they are <b>stunned for +75% longer</b>.</li>
+                <dd>- <i>Valkyrie's Rage</i> then <b>deactivates</b></dd></dl>`;
                 break;
         //End
             default: 
@@ -5583,6 +5642,10 @@ function fixedChar(char){
         case "auroSta":
             document.getElementById("charImg").src = "DBD Website/Survivor/Characters/Aurora Stardotter/T_UI_S54_storeBackground.png";
             document.getElementById("charName").innerHTML = "Aurora Stardotter";
+            break;
+        case "sienSha":
+            document.getElementById("charImg").src = "DBD Website/Survivor/Characters/Sienna Shaw/T_UI_S55_storeBackground.png";
+            document.getElementById("charName").innerHTML = "Sienna Shaw";
             break;
         default:
             document.getElementById("charImg").src = "DBD Website/Survivor/Characters/Universal/RandomSurvPlaceholder.png";

@@ -55,6 +55,7 @@ let krasueRem = localStorage.getItem("krasue");
 let firstRem = localStorage.getItem("first");
 let slasherRem = localStorage.getItem("slasher");
 let judgmentRem = localStorage.getItem("judgment");
+let terrifierRem = localStorage.getItem("terrifier");
 //Base Perks
 let univPerksRem = localStorage.getItem("univPerksKill");
 let anyChoRem = localStorage.getItem("anyChoKill");
@@ -235,6 +236,10 @@ let silShaRem = localStorage.getItem("silShaKill");
 let celWitRem = localStorage.getItem("celWitKill");
 let hexUndYouThuRem = localStorage.getItem("hexUndYouThuKill");
 let layWasRem = localStorage.getItem("layWasKill");
+//Terrifier Perks
+let funBusRem = localStorage.getItem("funBusKill");
+let kilSprRem = localStorage.getItem("kilSprKill");
+let lauRem = localStorage.getItem("lauKill");
 
 //Addons
 let commonsRem = localStorage.getItem("commonsKill");
@@ -333,6 +338,7 @@ function loadPref(){
     if(firstRem=="true"){checking("first",true);}
     if(slasherRem=="true"){checking("slasher",true);}
     if(judgmentRem=="true"){checking("judgment",true);}
+    if(terrifierRem=="true"){checking("terrifier",true);}
     
 //Perks
     if(univPerksRem=="true"){checking("univPerks",true);}
@@ -514,6 +520,10 @@ function loadPref(){
     if(celWitRem=="true"){checking("celWit",true);}  
     if(hexUndYouThuRem=="true"){checking("hexUndYouThu",true);}  
     if(layWasRem=="true"){checking("layWas",true);}
+//Terrifier Perks
+    if(funBusRem=="true"){checking("funBus",true);}  
+    if(kilSprRem=="true"){checking("kilSpr",true);}  
+    if(lauRem=="true"){checking("lau",true);}
     
 //Addons
     if(commonsRem=="true"){checking("commons",true);}
@@ -2452,6 +2462,43 @@ function randomAddons(char){
                 addonPool.push("obsidianFeather");
             }
             break;
+        case "terrifier":
+        //Commons
+            if($("#commons").is(":checked")){
+                addonPool.push("alliesScalp");
+                addonPool.push("blackenedHeart");
+                addonPool.push("bottleOfBleach");
+                addonPool.push("mikesPhone");
+            }
+        //Uncommons
+            if($("#uncommons").is(":checked")){
+                addonPool.push("bloodstainedBullet");
+                addonPool.push("brookesPustule");
+                addonPool.push("burntWings");
+                addonPool.push("shinyTricycle");
+                addonPool.push("siennasFlesh");
+            }
+        //Rares
+            if($("#rares").is(":checked")){
+                addonPool.push("candyHeadBowl");
+                addonPool.push("deadOpossum");
+                addonPool.push("emily");
+                addonPool.push("thortonSalt");
+                addonPool.push("victoriasEye");
+            }
+        //Very Rares
+            if($("#veryRares").is(":checked")){
+                addonPool.push("artCrispies");
+                addonPool.push("explosiveGift");
+                addonPool.push("jonathansSkull");
+                addonPool.push("wackyJacks");
+            }
+        //Ultra Rares
+            if($("#ultraRares").is(":checked")){
+                addonPool.push("ductTape");
+                addonPool.push("ninthCircle");
+            }
+            break;
         default:
 
     }
@@ -3224,6 +3271,7 @@ function selectAllKill(){
     if(!$("#first").is(":checked")){checking("first",true);}
     if(!$("#slasher").is(":checked")){checking("slasher",true);}
     if(!$("#judgment").is(":checked")){checking("judgment",true);}
+    if(!$("#terrifier").is(":checked")){checking("terrifier",true);}
 }
 function deselectAllKill(){
     if($("#trapper").is(":checked")){checking("trapper",false);}
@@ -3270,6 +3318,7 @@ function deselectAllKill(){
     if($("#first").is(":checked")){checking("first",false);}
     if($("#slasher").is(":checked")){checking("slasher",false);}
     if($("#judgment").is(":checked")){checking("judgment",false);}
+    if($("#terrifier").is(":checked")){checking("terrifier",false);}
 }
 //Perks
 function selectAllPerk(){
@@ -3452,6 +3501,10 @@ function selectAllPerk(){
     if(!$("#celWit").is(":checked")){checking("celWit",true);}  
     if(!$("#hexUndYouThu").is(":checked")){checking("hexUndYouThu",true);}  
     if(!$("#layWas").is(":checked")){checking("layWas",true);}
+    //Terrifier Perks
+    if(!$("#funBus").is(":checked")){checking("funBus",true);}  
+    if(!$("#kilSpr").is(":checked")){checking("kilSpr",true);}  
+    if(!$("#lau").is(":checked")){checking("lau",true);}
 }
 function deselectAllPerk(){
     if($("#univPerks").is(":checked")){checking("univPerks",false);}
@@ -3633,6 +3686,10 @@ function deselectAllPerk(){
     if($("#celWit").is(":checked")){checking("celWit",false);}  
     if($("#hexUndYouThu").is(":checked")){checking("hexUndYouThu",false);}  
     if($("#layWas").is(":checked")){checking("layWas",false);}
+    //Terrifier Perks
+    if($("#funBus").is(":checked")){checking("funBus",false);}  
+    if($("#kilSpr").is(":checked")){checking("kilSpr",false);}  
+    if($("#lau").is(":checked")){checking("lau",false);}
 }
 //Add-ons
 function selectAllAddon(){
@@ -3971,6 +4028,12 @@ function fixedChar(char){
             document.getElementById("powerImg").src = "DBD Website/Killer/Powers/Judgment/Will of the Gods.png";
             document.getElementById("powerName").innerHTML = "Will of the Gods";
             break;
+        case "terrifier":
+            document.getElementById("charImg").src = "DBD Website/Killer/Characters/Terrifier/T_UI_K45_storeBackground.png";
+            document.getElementById("charName").innerHTML = "The Terrifier";
+            document.getElementById("powerImg").src = "DBD Website/Killer/Powers/Terrifier/Bag of Toys.png";
+            document.getElementById("powerName").innerHTML = "Bag of Toys";
+            break;
         default:
             document.getElementById("charImg").src = "DBD Website/Killer/Characters/Universal/RandomKiller Placeholder.png";
             document.getElementById("charName").innerHTML = "Any Killer (Defaulted)";
@@ -4097,10 +4160,11 @@ function fixedPerks(perk1,perk2,perk3,perk4){
                 document.getElementById("perkTooltip" + (i + 1)).innerHTML = `At the start of the Trial, <b>4 random Hooks</b>, as well as the <b>4 Basement Hooks</b>, are changed into <b>Scourge Hooks</b>: 
                 <ul><li>The <b>Auras</b> of <b>Scourge Hooks</b> are revealed to you in white.</li></ul>
                 Whenever a Survivor is hooked onto a <b>Scourge Hook</b>, the following effect applies when you are farther than 24 metres from the hooked Survivor:
-                <ul><li>Generators not being repaired regress at 
-                <b style="color: #e8c252;">150</b>/
-                <b style="color: #199b1e;">175</b>/
-                <b style="color: #ac3ee3;">200</b>% speed.</li></ul>`;
+                <ul><li>Generators not being repaired regress at <b>200% speed</b>.</li>
+                <li>When the <b>Survivor is no longer hooked</b> this effect ends in 
+                <b style="color: #e8c252;">20</b>/
+                <b style="color: #199b1e;">25</b>/
+                <b style="color: #ac3ee3;">30</b> seconds.</li></ul>`;
                 break;
             case "shaHop":
                 document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Killer/Characters/Universal/Shattered Hope.png";
@@ -4162,7 +4226,7 @@ function fixedPerks(perk1,perk2,perk3,perk4){
                 While outside of 
                 <b style="color: #e8c252;">28</b>/
                 <b style="color: #199b1e;">26</b>/
-                <b style="color: #ac3ee3;">24</b> metres of at least one Survivor, you gain <b>5</b> % <b>Haste</b> Status Effect`;
+                <b style="color: #ac3ee3;">24</b> metres of at least one Survivor, you gain <b>7% Haste</b> Status Effect`;
                 break;
     //Unique Killer Perks Start
 
@@ -5441,17 +5505,14 @@ function fixedPerks(perk1,perk2,perk3,perk4){
             case "darArr":
                 document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Killer/Characters/Lich/Dark Arrogance.png";
                 document.getElementById("perk" + (i + 1)).innerHTML = "Dark Arrogance";
-                document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "11pt";
-                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `Increases your Vaulting speed in exchange for increased vulnerability to being blinded and stunned:
-                <ul><li>Permanently increases the duration of Killer Blinds by any means and the duration of Pallet Stuns by <b>25%</b></li>
-                <li>Permanently increases your Vaulting speed by 
-                <b style="color: #e8c252;">15</b>/
-                <b style="color: #199b1e;">20</b>/
-                <b style="color: #ac3ee3;">25</b> %</li>
-                <li>Permanently decreases your Basic Attack cooldown by 
-                <b style="color: #e8c252;">15</b>/
-                <b style="color: #199b1e;">20</b>/
-                <b style="color: #ac3ee3;">25</b> %</li></ul>`;
+                document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "12pt";
+                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `Increases your <b>Vaulting speed</b> in exchange for <b>increased vulnerability to being blinded and stunned</b>:
+                <ul><li><b>Permanently increases the duration of Killer Blinds by any means</b> and the <b>duration of Pallet Stuns</b> by <b>15%</b></li>
+                <li><b>Permanently increases your Vaulting speed</b> by <b>15%</b></li>
+                <li><b>Permanently decreases your successful Basic Attack cooldown</b> by 
+                <b style="color: #e8c252;">13</b>/
+                <b style="color: #199b1e;">14</b>/
+                <b style="color: #ac3ee3;">15</b> %</li></ul>`;
                 break;
             case "lanTou":
                 document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Killer/Characters/Lich/Languid Touch.png";
@@ -5656,9 +5717,9 @@ function fixedPerks(perk1,perk2,perk3,perk4){
                 Once you accumulate <b>4 Tokens</b>, <b>all Survivors</b> suffer from the following effects:
                 <ul><li>Causes them to scream</li>
                 <li>Inflicts the <b>Exposed Status Effect</b> for 
-                <b style="color: #e8c252;">80</b>/
-                <b style="color: #199b1e;">85</b>/
-                <b style="color: #ac3ee3;">90</b> seconds</li></ul>`;
+                <b style="color: #e8c252;">60</b>/
+                <b style="color: #199b1e;">65</b>/
+                <b style="color: #ac3ee3;">70</b> seconds</li></ul>`;
                 break;  
             case "wanEye":
                 document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Killer/Characters/Krasue/Wandering Eye.png";
@@ -5768,6 +5829,42 @@ function fixedPerks(perk1,perk2,perk3,perk4){
                 <b style="color: #e8c252;">55</b>/
                 <b style="color: #199b1e;">50</b>/
                 <b style="color: #ac3ee3;">45</b> seconds.`;
+                break; 
+        //Terrifier Perks
+            case "funBus":
+                document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Killer/Characters/Terrifier/Funny Business.png";
+                document.getElementById("perk" + (i + 1)).innerHTML = "Funny Business";
+                document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "10pt";
+                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `<b>Damaging a Generator</b> grants <b>+10% Haste Status Effect</b> for <b>10 seconds</b> and triggers <b>one random effect</b>: 
+                <ul><li>Retain the <b>Haste</b> effect for <b>5 seconds longer</b></li>
+                <li><b>Get stunned</b> for <b>2 seconds</b></li>
+                <li><b>Block the Generator</b> for <b>30 seconds</b></li>
+                <li><b>The Generator spews out confetti! But nothing actually happens</b></li></ul>
+                The same effect cannot happen twice in a row<br><br>
+                This perk then goes on a <b style="color: #e8c252;">60</b>/
+                <b style="color: #199b1e;">50</b>/
+                <b style="color: #ac3ee3;">40</b> seconds cooldown`;
+                break;
+            case "kilSpr":
+                document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Killer/Characters/Terrifier/Kill Spree.png";
+                document.getElementById("perk" + (i + 1)).innerHTML = "Kill Spree";
+                document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "15pt";
+                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `When <b>all Survivors have reached the second Hook Stage</b> and <b>all Generators have been completed</b>, you can <b>kill Survivors</b>.<br><br>
+                <b>While killing a Survivor</b>, <b>Exit Gate Switches are blocked</b> by The Entity and for <b style="color: #e8c252;">12</b>/
+                <b style="color: #199b1e;">18</b>/
+                <b style="color: #ac3ee3;">20</b> seconds after`;
+                break;  
+            case "lau":
+                document.getElementById("perk" + (i + 1) + "Img").src="DBD Website/Killer/Characters/Terrifier/Laughingstock.png";
+                document.getElementById("perk" + (i + 1)).innerHTML = "Laughingstock";
+                document.getElementById("perkTooltip" + (i + 1)).style.fontSize = "14pt";
+                document.getElementById("perkTooltip" + (i + 1)).innerHTML = `Survivors within <b>12 metres of a completed Generator</b> suffer from:
+                <ul><li><b>Exhausted</b> and <b>Oblivious</b> Status Effects</li></ul>
+                These effects linger for 
+                <b style="color: #e8c252;">3</b>/
+                <b style="color: #199b1e;">4</b>/
+                <b style="color: #ac3ee3;">5</b> seconds.<br>
+                You also see <b>Auras of completed Generators</b>.`;
                 break;
     //End
             default: 
@@ -9579,6 +9676,92 @@ function fixedAddon(addon1,addon2){
             case "obsidianFeather": 
                 document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Judgment/Addons/Obsidian Feather.png";
                 document.getElementById("addonName" + (i + 1)).innerHTML = "Obsidian Feather";
+                break;
+        //Terrifier Addons
+            //Commons
+            case "alliesScalp": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Allie's Scalp.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Allie's Scalp";
+                break;
+            case "blackenedHeart": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Blackened Heart.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Blackened Heart";
+                break;
+            case "bottleOfBleach": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Bottle of Bleach.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Bottle of Bleach";
+                break;
+            case "mikesPhone": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Mike's Phone.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Mike's Phone";
+                break;
+            //Uncommons
+            case "bloodstainedBullet": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Bloodstained Bullet.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Bloodstained Bullet";
+                break;
+            case "brookesPustule": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Brooke's Pustule.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Brooke's Pustule";
+                break;
+            case "burntWings": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Burnt Wings.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Burnt Wings";
+                break;
+            case "shinyTricycle": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Shiny Tricycle.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Shiny Tricycle";
+                break;
+            case "siennasFlesh": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Sienna's Flesh.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Sienna's Flesh";
+                break;
+            //Rares
+            case "candyHeadBowl": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Candy Head Bowl.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Candy Head Bowl";
+                break;
+            case "deadOpossum": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Dead Opossum.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Dead Opossum";
+                break;
+            case "emily": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Emily.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Emily";
+                break;
+            case "thortonSalt": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Thornton Salt.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Thornton Salt";
+                break;
+            case "victoriasEye": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Victoria's Eye.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Victoria's Eye";
+                break;
+            //Very Rares
+            case "artCrispies": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Art Crispies.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Art Crispies";
+                break;
+            case "explosiveGift": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Explosive Gift.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Explosive Gift";
+                break;
+            case "jonathansSkull": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Jonathan's Skull.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Jonathan's Skull";
+                break;
+            case "wackyJacks": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Wacky Jacks.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Wacky Jacks";
+                break;
+            //Ultra Rares
+            case "ductTape": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/Duct Tape.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "Duct Tape";
+                break;
+            case "ninthCircle": 
+                document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Terrifier/The Ninth Circle.png";
+                document.getElementById("addonName" + (i + 1)).innerHTML = "The Ninth Circle";
                 break;
             default: 
                 document.getElementById("addonImg" + (i + 1)).src = "DBD Website/Killer/Powers/Universal/Killer No Choice Addon.png";

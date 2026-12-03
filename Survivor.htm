@@ -35,8 +35,8 @@
                 </div>
             <!--First Survivor Selection Column-->
                 <div class="dropdownSurv" id="dropSurvs1">
-                    <input type="checkbox" id="auroSta" name="auroSta" value="Aurora Stardotter" onchange="namedCharPooled(name)">
-                    <label for="auroSta">Aurora Stardotter <mark>NEW!</mark></label><br>
+                    <input type="checkbox" id="sienSha" name="sienSha" value="Sienna Shaw" onchange="namedCharPooled(name)">
+                    <label for="sienSha">Sienna Shaw <mark>NEW!</mark></label><br>
 
                     <input type="checkbox" id="dwigFai" name="dwigFai" value="Dwight Fairfield" onchange="namedCharPooled(name)">
                     <label for="dwigFai">Dwight Fairfield</label><br>
@@ -211,6 +211,9 @@
 
                     <input type="checkbox" id="shanWii" name="shanWii" value="Shane Wiigwaas" onchange="namedCharPooled(name)">
                     <label for="shanWii">Shane Wiigwaas</label><br>
+
+                    <input type="checkbox" id="auroSta" name="auroSta" value="Aurora Stardotter" onchange="namedCharPooled(name)">
+                    <label for="auroSta">Aurora Stardotter</label><br>
                 </div>  
             </div>
     <!--Perks Selection Start Here-->
@@ -244,16 +247,16 @@
                         <br>
                     </fieldset>
 
-                    <fieldset class="auroStaPerks">
-                        <legend>Aurora Stardotter <mark>NEW!</mark></legend>
-                        <input type="checkbox" id="booSte" name="booSte" value="Boon: Steadfast" onchange="namedPerkPooled(name)">
-                        <label for="booSte">Boon: Steadfast</label><br>
+                    <fieldset class="sienShaPerks">
+                        <legend>Sienna Shaw <mark>NEW!</mark></legend>
+                        <input type="checkbox" id="besGifEve" name="besGifEve" value="Best Gift Ever" onchange="namedPerkPooled(name)">
+                        <label for="besGifEve">Best Gift Ever</label><br>
 
-                        <input type="checkbox" id="fruYouLab" name="fruYouLab" value="Fruits of Your Labor" onchange="namedPerkPooled(name)">
-                        <label for="fruYouLab">Fruits of Your Labor</label><br>
+                        <input type="checkbox" id="shaTra" name="shaTra" value="Shared Trauma" onchange="namedPerkPooled(name)">
+                        <label for="shaTra">Shared Trauma</label><br>
                         
-                        <input type="checkbox" id="salCry" name="salCry" value="Salvation's Cry" onchange="namedPerkPooled(name)">
-                        <label for="salCry">Salvation's Cry</label><br>
+                        <input type="checkbox" id="valRag" name="valRag" value="Valkyrie's Rage" onchange="namedPerkPooled(name)">
+                        <label for="valRag">Valkyrie's Rage</label><br>
                     </fieldset>
 
                     <fieldset class="dwigFaiPerks">
@@ -363,10 +366,6 @@
                         <input type="checkbox" id="tec" name="tec" value="Technician" onchange="namedPerkPooled(name)">
                         <label for="tec">Technician</label><br>
                     </fieldset>
-                    
-                </div>
-            <!--Second Perk Selection Column-->
-                <div class="dropdownPerk" id="dropPerks2">
 
                     <fieldset class="daviKinPerks">
                         <legend>David King</legend>
@@ -379,7 +378,11 @@
                         <input type="checkbox" id="weGonLivFor" name="weGonLivFor" value="We're Gonna Live Forever" onchange="namedPerkPooled(name)">
                         <label for="weGonLivFor">We're Gonna Live Forever</label><br>
                     </fieldset>
-                                
+                    
+                </div>
+            <!--Second Perk Selection Column-->
+                <div class="dropdownPerk" id="dropPerks2">
+          
                     <fieldset class="quenSmiPerks">
                         <legend>Quentin Smith</legend>
                         <input type="checkbox" id="pha" name="pha" value="Pharmacy" onchange="namedPerkPooled(name)">
@@ -498,12 +501,8 @@
 
                         <input type="checkbox" id="lucBre" name="lucBre" value="Lucky Break" onchange="namedPerkPooled(name)">
                         <label for="lucBre">Lucky Break</label><br>
-                    </fieldset>   
-                         
-                </div>
-            <!--Third Perk Selection Column-->
-                <div class="dropdownPerk" id="dropPerks3">
-        
+                    </fieldset>  
+                    
                     <fieldset class="zariKasPerks">
                         <legend>Zarina Kassir</legend>
                         <input type="checkbox" id="forThePeo" name="forThePeo" value="For the People" onchange="namedPerkPooled(name)">
@@ -526,8 +525,12 @@
 
                         <input type="checkbox" id="souGua" name="souGua" value="Soul Guard" onchange="namedPerkPooled(name)">
                         <label for="souGua">Soul Guard</label><br>
-                    </fieldset>   
-                                 
+                    </fieldset>
+                         
+                </div>
+            <!--Third Perk Selection Column-->
+                <div class="dropdownPerk" id="dropPerks3">
+           
                     <fieldset class="feliRicPerks">
                         <legend>Felix Richter</legend>
                         <input type="checkbox" id="buiToLas" name="buiToLas" value="Built to Last" onchange="namedPerkPooled(name)">
@@ -635,11 +638,7 @@
                         <input type="checkbox" id="resMan" name="resMan" value="Residual Manifest" onchange="namedPerkPooled(name)">
                         <label for="resMan">Residual Manifest</label><br>
                     </fieldset>
-                       
-                </div>
-            <!--Fourth Perk Selection Column-->
-                <div class="dropdownPerk" id="dropPerks4">
-         
+
                     <fieldset class="adaWonPerks">
                         <legend>Ada Wong</legend>
                         <input type="checkbox" id="lowPro" name="lowPro" value="Low Profile" onchange="namedPerkPooled(name)">
@@ -675,7 +674,11 @@
                         <input type="checkbox" id="quiGam" name="quiGam" value="Quick Gambit" onchange="namedPerkPooled(name)">
                         <label for="quiGam">Quick Gambit</label><br>
                     </fieldset>
-
+                       
+                </div>
+            <!--Fourth Perk Selection Column-->
+                <div class="dropdownPerk" id="dropPerks4">
+         
                     <fieldset class="thalLyrPerks">
                         <legend>Thalita Lyra</legend>
                         <input type="checkbox" id="cutLoo" name="cutLoo" value="Cut Loose" onchange="namedPerkPooled(name)">
@@ -771,11 +774,7 @@
                         <input type="checkbox" id="stiSig" name="stiSig" value="Still Sight" onchange="namedPerkPooled(name)">
                         <label for="stiSig">Still Sight</label><br>
                     </fieldset>
-                
-                </div>
-            <!--Fifth Perk Selection Column-->
-                <div class="dropdownPerk" id="dropPerks5">
-   
+
                     <fieldset class="laraCroPerks">
                         <legend>Lara Croft</legend>
                         <input type="checkbox" id="fin" name="fin" value="Finesse" onchange="namedPerkPooled(name)">
@@ -823,7 +822,11 @@
                         <input type="checkbox" id="rapRes" name="rapRes" value="Rapid Response" onchange="namedPerkPooled(name)">
                         <label for="rapRes">Rapid Response</label><br>
                     </fieldset>
-                    
+                
+                </div>
+            <!--Fifth Perk Selection Column-->
+                <div class="dropdownPerk" id="dropPerks5">
+   
                     <fieldset class="rickGriPerks">
                         <legend>Rick Grimes</legend>
                         <input type="checkbox" id="apoIng" name="apoIng" value="Apocalyptic Ingenuity" onchange="namedPerkPooled(name)">
@@ -907,6 +910,19 @@
                         <input type="checkbox" id="widOpeThr" name="widOpeThr" value="Wide Open Throttle" onchange="namedPerkPooled(name)">
                         <label for="widOpeThr">Wide Open Throttle</label><br>
                     </fieldset>
+
+                    <fieldset class="auroStaPerks">
+                        <legend>Aurora Stardotter</legend>
+                        <input type="checkbox" id="booSte" name="booSte" value="Boon: Steadfast" onchange="namedPerkPooled(name)">
+                        <label for="booSte">Boon: Steadfast</label><br>
+
+                        <input type="checkbox" id="fruYouLab" name="fruYouLab" value="Fruits of Your Labor" onchange="namedPerkPooled(name)">
+                        <label for="fruYouLab">Fruits of Your Labor</label><br>
+                        
+                        <input type="checkbox" id="salCry" name="salCry" value="Salvation's Cry" onchange="namedPerkPooled(name)">
+                        <label for="salCry">Salvation's Cry</label><br>
+                    </fieldset>
+
                 </div>
             </div>
     <!--Items Selection Start Here-->
